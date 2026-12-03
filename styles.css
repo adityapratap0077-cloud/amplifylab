@@ -127,7 +127,7 @@ textarea.invalid, input.invalid { border-color: var(--red); box-shadow: 0 0 0 3p
 .btn:active { transform: scale(0.97); }
 .btn:disabled { opacity: 0.45; cursor: not-allowed; transform: none; }
 .btn-primary {
-  background: linear-gradient(90deg, #0ea5b7, #a855f7); color: #fff; border: none;
+  background: linear-gradient(90deg, #0b7c8d, #7c2fd0); color: #fff; border: none;
   box-shadow: 0 8px 28px rgba(34, 211, 238, 0.28);
 }
 .btn-primary:hover:not(:disabled) { box-shadow: 0 8px 34px rgba(168, 85, 247, 0.4); }
